@@ -1,0 +1,59 @@
+/* Fondo y contenedor principal */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 2rem;
+}
+
+/* Card del login */
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* Contenido de la tarjeta */
+.login-card-content {
+  padding: 2rem !important;
+}
+
+/* Encabezado */
+.login-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.login-icon-wrapper {
+  width: 60px;
+  height: 60px;
+  background-color: var(--mui-palette-primary-main, #1976d2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem auto;
+}
+
+.login-title {
+  font-weight: bold !important;
+}
+
+.login-subtitle {
+  margin-top: 0.5rem !important;
+}
+
+.login-button {
+  padding: 0.9rem !important;
+  font-size: 1.1rem !important;
+  font-weight: bold !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+.login-button:hover {
+  background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%) !important;
+}
+
