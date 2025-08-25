@@ -1,46 +1,40 @@
-# Getting Started with Create React App
+Sistema de Gestión de Empleados – Gabriel Covarrubias 
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Descripción 
+Este proyecto es un frontend para un sistema de gestión de empleados, que permite:
+- Autenticación de usuarios mediante login con validación de campos. 
+- Operaciones CRUD completas sobre empleados: crear, leer, actualizar y eliminar.
 
-## Available Scripts
+Uso de React, TypeScript, Css y MUI. Manejo seguro de tokens de autenticación para proteger la sesión del usuario. 
 
-In the project directory, you can run:
+El frontend se conecta a la API proporcionada por SCM LATAM: https://github.com/GuillermoGodoy/EmployeeAPI Tecnologías utilizadas 
 
-### `npm start`
+Frontend: React, TypeScript, Css 
+UI: Material UI (MUI) 
+Gestión de estado: React hooks (useState, useEffect) y hooks (useAuth, useEmployees) 
+Consumo de API: Axios (api.ts) 
+Validaciones: Validaciones de campos en login y formularios de empleados.
+ 
+Funcionalidades: 
+- Formulario de login con validación de campos obligatorios. 
+- Gestión de empleados (CRUD) 
+- Lista de empleados con filtros por departamento. 
+- Creación de nuevos empleados. 
+- Edición de empleados existentes. 
+- Eliminación de empleados con confirmación. 
+- Redirección al login si el token es inválido o expira. 
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+Instalación y ejecución Clona el repositorio: 
+git clone https://github.com/GabC45/employee-management-frontend-Gabriel-Covarrubias.git 
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+cd employee-management 
 
-### `npm test`
+Instala dependencias: 
+npm install 
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Ejecuta la aplicación: 
+npm start 
 
-### `npm run build`
+Abre tu navegador en http://localhost:3000 
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+Se optó por un diseño simple que sea fácil e intuitivo de usar. Se utilizó React con TypeScript para seguridad, MUI para una interfaz profesional, hooks personalizados (useAuth y useEmployees) para centralizar lógica y reutilizar código, Axios con interceptors para manejo de token y errores de autenticación, y validaciones del lado del cliente para mejorar la experiencia de usuario.
